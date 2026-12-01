@@ -8,17 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d70759b0d1fc90f8",
+            "id": "3a6efe10a8037a3e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "file:/Users/stephbg/Downloads/array-sizes-notes.md",
-                "mode": "source",
-                "source": false
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": -0.5204372954368592
+                }
               },
-              "icon": "lucide-file",
-              "title": "array-sizes-notes"
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
             }
           }
         ]
@@ -99,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "Untitled.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,9 +121,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "Untitled.canvas",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -170,12 +173,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,12 +191,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "d70759b0d1fc90f8",
+  "active": "3a6efe10a8037a3e",
   "lastOpenFiles": [
-    "wiki/index.md",
-    "CLAUDE.md",
-    "README.md",
+    "private/soul.md",
+    "private/self reflection.md",
+    "private/purpose.md",
+    "private/production.md",
+    "private/mind.md",
+    "private/learning.md",
+    "private/deep thoughts.md",
+    "private/body.md",
+    "private/personal interests.md",
+    "private/stephanie..md",
+    "private/When life becomes difficult?.md",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "private/Untitled.base",
+    "why do we learn. jpg.md",
+    "private/Mapped Thoughts.canvas",
+    "Mapped Thoughts.canvas",
+    "raw-sources/Why do we learn.jpg.jpeg",
+    "raw-sources/why do we learn. jpg.md",
+    "raw-sources/Untitled.md",
     "wiki/log.md",
+    "wiki/index.md",
+    "5D30E4AA-77B4-463B-AA1C-BF363A84A2ED_1_105_c 2.jpeg",
+    "5D30E4AA-77B4-463B-AA1C-BF363A84A2ED_1_105_c 1.jpeg",
+    "CLAUDE.md",
+    "health.md",
+    "2026-11-29.md",
+    "file:/Users/stephbg/Downloads/array-sizes-notes.md",
+    "README.md",
     "Cla",
     "private",
     "wiki",
