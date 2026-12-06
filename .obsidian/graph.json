@@ -1,22 +1,30 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "file:md",
   "showTags": false,
   "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": false,
   "collapse-color-groups": false,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    }
+  ],
   "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.290661304736372,
-  "repelStrength": 12.5601802442784,
-  "linkStrength": 0.876284629133155,
-  "linkDistance": 56,
-  "scale": 1.4187359772915773,
+  "centerStrength": 0.41559761209196,
+  "repelStrength": 13.0664150265121,
+  "linkStrength": 1,
+  "linkDistance": 126,
+  "scale": 1.0503931376011773,
   "close": true
 }

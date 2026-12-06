@@ -11,20 +11,28 @@
             "id": "3a6efe10a8037a3e",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": -0.5204372954368592
-                }
+                "file": "private/exercise.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "exercise"
+            }
+          },
+          {
+            "id": "94be274f557ce43c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -121,7 +129,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Untitled.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -137,7 +144,7 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
@@ -164,7 +171,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CLAUDE.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -174,7 +180,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -191,37 +197,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "3a6efe10a8037a3e",
+  "active": "94be274f557ce43c",
   "lastOpenFiles": [
-    "private/soul.md",
+    "raw-sources/exercise.md",
+    "private/nutrition.md",
+    "private/personal interests.md",
     "private/self reflection.md",
     "private/purpose.md",
-    "private/production.md",
-    "private/mind.md",
+    "raw-sources/NURS_180 Final Reflection.md",
+    "NURS_180 Final Reflection.md",
     "private/learning.md",
-    "private/deep thoughts.md",
+    "private/mind.md",
+    "private/soul.md",
+    "private/rest.md",
+    "private/production.md",
     "private/body.md",
-    "private/personal interests.md",
-    "private/stephanie..md",
+    "private/knowledge review sessions.md",
+    "private/family.md",
+    "private/deep thoughts.md",
+    "raw-sources/skateboarding.jpeg",
     "private/When life becomes difficult?.md",
+    "private/stephanie..md",
+    "private/Vulnerability as a form of self compassion..md",
+    "private/stephanie v.1..canvas",
+    "().md",
+    "vol.md",
     "Untitled.canvas",
-    "Untitled 1.canvas",
+    "private/stephanie v.1..md",
+    "private/Untitled.canvas",
     "private/Untitled.base",
-    "why do we learn. jpg.md",
+    "raw-sources/nutrition-dinner.jpeg",
+    "raw-sources/biking-sunrise.jpeg",
+    "wiki/log.md",
+    "wiki/index.md",
+    "hidden.md",
+    "2026-11-29.md",
+    "Untitled 1.canvas",
     "private/Mapped Thoughts.canvas",
     "Mapped Thoughts.canvas",
     "raw-sources/Why do we learn.jpg.jpeg",
-    "raw-sources/why do we learn. jpg.md",
-    "raw-sources/Untitled.md",
-    "wiki/log.md",
-    "wiki/index.md",
     "5D30E4AA-77B4-463B-AA1C-BF363A84A2ED_1_105_c 2.jpeg",
     "5D30E4AA-77B4-463B-AA1C-BF363A84A2ED_1_105_c 1.jpeg",
-    "CLAUDE.md",
-    "health.md",
-    "2026-11-29.md",
-    "file:/Users/stephbg/Downloads/array-sizes-notes.md",
-    "README.md",
     "Cla",
     "private",
     "wiki",
