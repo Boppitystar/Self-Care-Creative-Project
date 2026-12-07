@@ -11,10 +11,14 @@
             "id": "9009e9a5bff4a3ef",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "final-project/letter to myself.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "letter to myself"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "final-project/letter to myself.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "final-project/letter to myself.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -183,16 +189,19 @@
   },
   "active": "9009e9a5bff4a3ef",
   "lastOpenFiles": [
-    "final-project/body.md",
-    "final-project/soul.md",
-    "final-project/self reflection.md",
-    "final-project/family.md",
-    "final-project/nutrition.md",
-    "final-project/purpose.md",
-    "final-project/rest.md",
     "final-project/exercise.md",
-    "private/Stuff to put back after.md",
+    "final-project/self reflection.md",
     "final-project/stephanie..md",
+    "final-project/soul.md",
+    "final-project/rest.md",
+    "final-project/mind.md",
+    "final-project/learning.md",
+    "final-project/body.md",
+    "examples.md",
+    "final-project/family.md",
+    "final-project/purpose.md",
+    "final-project/nutrition.md",
+    "private/Stuff to put back after.md",
     "private/stephanie v.1..canvas",
     "private/deep thoughts.md",
     "private/hidden.md",
@@ -200,8 +209,6 @@
     "private/What can I learn from negative events in life?.md",
     "private/Where do you see yourself in 10 years?.md",
     "private/Vulnerability as a form of connection..md",
-    "final-project/learning.md",
-    "final-project/mind.md",
     "private/knowledge review sessions.md",
     "raw-sources/2026-11-29.md",
     "raw-sources/finals-grind.png",

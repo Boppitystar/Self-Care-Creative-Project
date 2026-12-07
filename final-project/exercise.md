@@ -37,14 +37,5 @@ Reflecting on this table, I realized that instead of focusing on meeting 1 hour 
 | ----------------------------- | --------- | ----------------------------------------------------------------- | -------- | ---------------------------------- | ----------------------- | ------------------------------ |
 | Squats (during study session) | Muay Thai | Climbing up and down stairs for 5 minutes (during study sessions) | Skating  | Skateboarding (in between classes) | Biking (transportation) | Skateboarding (transportation) |
 
-**Examples**
-
-
-
-
-
-
-
-
 I will continue reporting for the next few weeks to continue using this platform to assist my daily life. 
 

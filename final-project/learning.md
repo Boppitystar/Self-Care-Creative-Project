@@ -6,7 +6,7 @@ My learning system is split up into 2 realms:
 
 [[knowledge review sessions]] for academic courses in physics and math, where I try to explain from fundamental truths and intuitively reason out further concepts that I am currently learning. This allows me to use **active recall methods** and **short, intense focus sessions** to study for exams and cement the knowledge as obvious truths in my brain. 
 
-[[personal interests ]] - An area to keep track of the rabbit holes, youtube videos and niche bits of knowledge that I obtain from Aerodesign team, FIRST Robotics, and personal projects. Recalling these are essential in specific environments (e.g. interviews, competition, troubleshooting). 
+[[personal interests ]] - an area to keep track of the rabbit holes, youtube videos and niche bits of knowledge that I obtain from Aerodesign team, FIRST Robotics, and personal projects. Recalling these are essential in specific environments (e.g. interviews, competition, troubleshooting). 
 
 ###### **Consistent Learning Review** 
 **Spreadsheet Tracker** 
