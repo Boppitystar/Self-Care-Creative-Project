@@ -9,10 +9,6 @@ After I moved to university, I had the idea that it was time to "grow up" and le
 
 I realize that those moments, the late night chats, the seemingly random conversations are the  underlying core of human existence and purpose. To connect with others. To reach out into the void and have someone respond with happiness, love and genuine care. To be that someone who responds to those who reach out for connection. 
 
-My english teacher, Ms. Pettigrew was right. That life is about connections and making the choice to help and contribute to other's lives and understanding of the world. Without love, gratitude and care, we are left to stare into the void in despair of the pain of rationalizing existence. 
-
-[[Vulnerability as a form of connection.]]
-
 **Relationship Gratitude Log**
 The ways I have practiced my core values in real life are and the connections/moments I am grateful for: 
 - making up time to stay up late to call and talk with my best friend studying at a different university 

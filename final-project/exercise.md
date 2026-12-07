@@ -22,7 +22,6 @@ For context: This is in a schedule with 5 engineering classes, 5-7 hour weekly c
 | Monday | Tuesday   | Wednesday | Thursday      | Friday  | Saturday | Sunday |
 | ------ | --------- | --------- | ------------- | ------- | -------- | ------ |
 | none   | Muay Thai | none      | Skateboarding | Skating | none     | Biking |
-|        |           |           |               |         |          |        |
 
 **Midterm Week (Term 1, before reading break)**
 
