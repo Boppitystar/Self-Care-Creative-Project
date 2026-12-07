@@ -21,7 +21,13 @@ The ways I have practiced my core values in real life are and the connections/mo
 - trying to be more kind + show empathy to others and understanding of their situations (team members)
 - Expressing my gratitude for a good team member and the work they put into our project. 
 
-**People/Relationships I care about:**
+**People/Relationships that are important:**
 
-- My aunt, mom, grandma and myself  
-![[BA105804-6DB5-4E3A-B750-B8C5FF496A0A_4_5005_c.jpeg|280]]
+- My aunt, mom, grandma, dad, little brother 
+
+- My best friend: Stephanie 
+- My high school teachers: Mrs. Pettigrew, Mr. Johnson, Mr. Freeman, Ms. Jensen, Mr. Stewart
+
+
+
+- ![[family-dinner.jpeg|201]]
