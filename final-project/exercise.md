@@ -13,7 +13,7 @@
 
 
 **Exercise Practices Review** 
-After moving to university, I have noticed that I am less active than I was before. However, I have a greater courseload and face greater stressors in university that I must adapt to before I am able to exercise to the level that I find healthy. For the past 3 months, I have gone to muay thai class every 2 weeks, gone skateboarding at least twice a week and skating about every 2 weeks. However, I have also been sitting more often and for longer periods of time. To review exercise on a daily basis, I compare a table of the exercises I have completed every day of an average week. 
+After moving to university, I have noticed that I am less active than I was before. I recognize that I face greater stressors in university such as courseload that restrict my ability to exercise consistently. For the past 3 months, I have gone to Muay Thai class every 2 weeks, gone skateboarding at least twice a week and skating about every 2 weeks. However, I have also been sitting more often and for longer periods of time. To review exercise on a daily basis, I compare a table of the exercises I have completed every day of an average week. 
 
 For context: This is in a schedule with 5 engineering classes, 5-7 hour weekly commitment to Aerodesign team, on meal plan and living in residence. 
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "final-project/letter to myself.md",
+                "file": "final-project/rest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "letter to myself"
+              "title": "rest"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "final-project/letter to myself.md",
+                "file": "final-project/rest.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "final-project/letter to myself.md",
+                "file": "final-project/rest.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -189,18 +189,20 @@
   },
   "active": "9009e9a5bff4a3ef",
   "lastOpenFiles": [
-    "final-project/exercise.md",
     "final-project/self reflection.md",
+    "final-project/nutrition.md",
+    "final-project/mind.md",
+    "final-project/learning.md",
+    "final-project/family.md",
+    "final-project/exercise.md",
+    "final-project/stressors in my life.md",
+    "final-project/letter to myself.md",
     "final-project/stephanie..md",
     "final-project/soul.md",
     "final-project/rest.md",
-    "final-project/mind.md",
-    "final-project/learning.md",
     "final-project/body.md",
     "examples.md",
-    "final-project/family.md",
     "final-project/purpose.md",
-    "final-project/nutrition.md",
     "private/Stuff to put back after.md",
     "private/stephanie v.1..canvas",
     "private/deep thoughts.md",
@@ -212,11 +214,9 @@
     "private/knowledge review sessions.md",
     "raw-sources/2026-11-29.md",
     "raw-sources/finals-grind.png",
-    "final-project/letter to myself.md",
     "private/production.md",
     "final-project/personal interests.md",
     "private/When life becomes difficult?.md",
-    "private/wiki/log.md",
     "raw-sources/family-dinner.jpeg",
     "final-project",
     "raw-sources/skateboarding.jpeg",
